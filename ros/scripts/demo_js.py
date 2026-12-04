@@ -1,5 +1,7 @@
 #!/usr/bin/env python3
 
+# SPDX-License-Identifier: MIT OR LicenseRef-CISST
+
 import math
 
 import rclpy
